@@ -53,7 +53,7 @@ export default {
     }
 
     // Länderseiten im alten Design vorübergehend gesperrt (im Menü ausgegraut)
-    if (/^\/(vietnam|japan|singapur|kambodscha|laos|philippinen)(\.html)?\/?$/i.test(url.pathname)) {
+    if (/^\/(japan|singapur|kambodscha|laos|philippinen)(\.html)?\/?$/i.test(url.pathname)) {
       return new Response(null, { status: 302, headers: { 'Location': '/laenderguides', 'Cache-Control': 'no-store', ...SECURITY_HEADERS } });
     }
 
