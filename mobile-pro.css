@@ -41,3 +41,15 @@ html body main details.g-credit > summary:not(#_):not(#__):not(#___):not(#____):
 html body main details.g-credit > summary:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::after{content:"+";font:400 1.7rem/1 Tajawal,Arial,sans-serif;color:#147b76}
 html body main details.g-credit[open] > summary:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::after{content:"−"}
 }
+@media(max-width:760px){
+/* Foto immer über seiner Überschrift, ohne Trennstriche und mit kleinem Abstand */
+html body main .duo.rev .duo-sl:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .duo.rev .duo-pic:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .duo.rev .duo-pics:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){order:0!important}
+html body main .duo:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){gap:6px!important;margin-bottom:14px!important}
+html body main .duo-text .g-grp details.m-fold:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-bottom:0!important}
+html body main .duo-text details.m-fold > summary:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){min-height:44px!important}
+html body main .duo-text .g-grp:not(:has(details)):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-top:6px}
+}
+@media(max-width:600px){
+/* Letzte Tabellenzeile ohne Strich, damit vor Aufklapp-Listen kein doppelter Strich steht */
+html body main .ort-table tr:last-child:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-bottom:0!important}
+}
