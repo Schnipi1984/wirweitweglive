@@ -118,3 +118,19 @@ function mapHints(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mapHints);else mapHints();
 })();
+(function(){
+function toTopHide(){
+  var b=document.getElementById('to-top');
+  if(!b||!window.matchMedia||!window.matchMedia('(max-width:700px)').matches)return;
+  var last=window.pageYOffset||0,tick=false;
+  window.addEventListener('scroll',function(){
+    if(tick)return;tick=true;
+    requestAnimationFrame(function(){
+      var y=window.pageYOffset||0;
+      if(y>last+8)b.classList.add('tt-hide');else if(y<last-8)b.classList.remove('tt-hide');
+      last=y;tick=false;
+    });
+  },{passive:true});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',toTopHide);else toTopHide();
+})();
