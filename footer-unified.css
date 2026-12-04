@@ -58,3 +58,5 @@ html body .meta:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):n
 button{color:inherit}
 @media(max-width:700px){html body .menu-toggle:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){color:#163c3a!important;-webkit-text-fill-color:#163c3a}}
 input[type=text],input[type=email],input[type=search],input[type=tel],textarea{-webkit-appearance:none;appearance:none}
+html{color-scheme:light}
+input[type=range],input[type=radio],input[type=checkbox],progress{accent-color:#147b76}
