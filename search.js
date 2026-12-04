@@ -105,14 +105,15 @@ function mapHints(){
   document.querySelectorAll('.bmap-scroll').forEach(function(sc){
     var fig=sc.parentNode;if(!fig||fig.querySelector('.bmap-hint'))return;
     function scrollable(){return sc.scrollWidth>sc.clientWidth+8}
-    function place(){if(scrollable()){sc.scrollLeft=Math.round((sc.scrollWidth-sc.clientWidth)/2);}}
     setTimeout(function(){
       if(!scrollable())return;
-      place();
-      var h=document.createElement('span');h.className='bmap-hint';h.setAttribute('aria-hidden','true');h.textContent='\u21C4';
+      var mid=Math.round((sc.scrollWidth-sc.clientWidth)/2);sc.scrollLeft=mid;
+      var h=document.createElement('span');h.className='bmap-hint';h.setAttribute('aria-hidden','true');h.innerHTML='<svg viewBox="0 0 24 24"><path d="M7 8l-4 4 4 4M17 8l4 4-4 4M3 12h18"/></svg>';
       fig.appendChild(h);
-      var moved=0;sc.addEventListener('scroll',function(){moved++;if(moved>2)h.classList.add('off');},{passive:true});
-      setTimeout(function(){h.classList.add('off');},9000);
+      var moved=false;sc.addEventListener('touchstart',function(){moved=true;h.classList.add('off')},{passive:true});
+      sc.addEventListener('scroll',function(){if(sc.dataset.auto){return}if(Math.abs(sc.scrollLeft-mid)>24){moved=true;h.classList.add('off')}},{passive:true});
+      /* Wackel-Bewegung: zeigt, dass sich die Karte verschieben laesst */
+      var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!moved){io.disconnect();sc.dataset.auto='1';sc.scrollTo({left:mid+70,behavior:'smooth'});setTimeout(function(){sc.scrollTo({left:mid-70,behavior:'smooth'})},650);setTimeout(function(){sc.scrollTo({left:mid,behavior:'smooth'});setTimeout(function(){delete sc.dataset.auto},500)},1300)}},{threshold:.6});io.observe(sc);
     },500);
   });
 }

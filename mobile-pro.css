@@ -1,0 +1,32 @@
+/* Mobil: ruhiger, randlose Fotos, Kapitel-Leiste in einer Zeile */
+@media(max-width:700px){
+html{scroll-padding-top:56px}
+html body .hnav:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){position:sticky;top:0;z-index:45;margin:20px 0 0;padding:0;background:#faf7f0;border-bottom:1px solid #e4dfd3;backdrop-filter:none;-webkit-backdrop-filter:none}
+html body .hnav ul:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){flex-wrap:nowrap;justify-content:flex-start;gap:0 26px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 20px 0 20px;-webkit-mask-image:linear-gradient(to right,#000 90%,transparent);mask-image:linear-gradient(to right,#000 90%,transparent)}
+html body .hnav ul::-webkit-scrollbar{display:none}
+html body .hnav li:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){flex:0 0 auto}
+html body .hnav li + li::before:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:none}
+html body .hnav a:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){padding:16px 0 14px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:#3c5a56;border-bottom:2px solid transparent;white-space:nowrap}
+html body .hnav a svg:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:none}
+html body .hnav a.is-active:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){color:#0f2a28;border-bottom-color:#147b76}
+html body .hnav a::after:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:none}
+html body main .duo-sl .slider:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;width:100vw!important;max-width:100vw!important;border-radius:0!important}
+html body main .slider:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;width:100vw!important;max-width:100vw!important;border-radius:0!important}
+html body main figure.pic:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;width:100vw!important;max-width:100vw!important;border-radius:0!important}
+html body main .duo > .duo-pic:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;width:100vw!important;max-width:100vw!important;border-radius:0!important}
+html body main .slider-track:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .slider-frame:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .slide img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main figure.pic img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .duo > .duo-pic img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-radius:0!important}
+html body main .slider-frame::after:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-radius:0!important}
+html body .g-sec:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){padding-top:34px!important;padding-bottom:0!important;margin-top:30px!important}
+html body .g-sec .gh:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-bottom:20px!important}
+}
+@media(max-width:700px){
+html body .hnav:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){position:sticky}
+html body .hnav .hnav-btn:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){position:absolute;top:0;bottom:0;width:44px;border:0;margin:0;padding:0;display:grid;place-items:center;cursor:pointer;z-index:3;transition:opacity .2s}
+html body .hnav .hnav-next:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){right:0;background:linear-gradient(to left,#faf7f0 55%,rgba(250,247,240,0))}
+html body .hnav .hnav-prev:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){left:0;background:linear-gradient(to right,#faf7f0 55%,rgba(250,247,240,0))}
+html body .hnav .hnav-btn svg:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){width:22px;height:22px;fill:none;stroke:#147b76;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;display:block}
+html body .hnav .hnav-btn.is-off:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){opacity:0;pointer-events:none}
+html body .hnav ul:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){-webkit-mask-image:none;mask-image:none;padding:0 46px 0 20px}
+html body details.kz > summary:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){font-family:Manrope,Arial,sans-serif!important;font-size:1.02rem!important;font-weight:700!important;letter-spacing:0!important;text-transform:none!important;line-height:1.35!important;color:#163c3a!important;padding:12px 0!important;gap:14px!important}
+}
+@media(max-width:700px){html body main .bb-two figure.pic:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .bb-two .pic:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-left:0!important;margin-right:0!important;width:auto!important;max-width:100%!important;border-radius:12px!important}}
