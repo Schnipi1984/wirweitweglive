@@ -98,3 +98,23 @@ function init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+(function(){
+function mapHints(){
+  if(!window.matchMedia||!window.matchMedia('(max-width:700px)').matches)return;
+  document.querySelectorAll('.bmap-scroll').forEach(function(sc){
+    var fig=sc.parentNode;if(!fig||fig.querySelector('.bmap-hint'))return;
+    function scrollable(){return sc.scrollWidth>sc.clientWidth+8}
+    function place(){if(scrollable()){sc.scrollLeft=Math.round((sc.scrollWidth-sc.clientWidth)/2);}}
+    setTimeout(function(){
+      if(!scrollable())return;
+      place();
+      var h=document.createElement('span');h.className='bmap-hint';h.setAttribute('aria-hidden','true');h.textContent='\u21C4';
+      fig.appendChild(h);
+      var moved=0;sc.addEventListener('scroll',function(){moved++;if(moved>2)h.classList.add('off');},{passive:true});
+      setTimeout(function(){h.classList.add('off');},9000);
+    },500);
+  });
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mapHints);else mapHints();
+})();

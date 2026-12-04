@@ -176,7 +176,7 @@ html body main .hero img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#
       svg.attr('viewBox','0 0 '+w+' '+h);
       const region=window.matchMedia('(max-width:599px)').matches;
       let proj;
-      if(region){proj=d3.geoMercator().fitExtent([[6,6],[w-6,h-6]],{type:'MultiPoint',coordinates:[[94.5,-10.5],[129,21.5]]});}
+      if(region){proj=d3.geoMercator().fitExtent([[6,6],[w-6,h-6]],{type:'MultiPoint',coordinates:[[94.5,-10.5],[129,24.5]]});}
       else{
         const ext={type:'MultiPoint',coordinates:[[60,-44],[60,54],[156,54],[156,-44]]};
         h=Math.min(Math.round(w*0.78),880);W.style.height=h+'px';
