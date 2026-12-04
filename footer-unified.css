@@ -54,3 +54,7 @@ html body .meta:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):n
 
 @media(max-width:700px){html body .ws-close:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){min-height:44px!important;min-width:60px}}
 @supports(height:100dvh){@media(max-width:1000px){html body .nav:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){max-height:calc(100dvh - 80px)!important}html body dialog:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){max-height:calc(100dvh - 2rem)!important}html body .dialog-content:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){max-height:calc(100dvh - 9rem)!important}}}
+
+button{color:inherit}
+@media(max-width:700px){html body .menu-toggle:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){color:#163c3a!important;-webkit-text-fill-color:#163c3a}}
+input[type=text],input[type=email],input[type=search],input[type=tel],textarea{-webkit-appearance:none;appearance:none}
