@@ -44,12 +44,23 @@ html body main details.g-credit[open] > summary:not(#_):not(#__):not(#___):not(#
 @media(max-width:760px){
 /* Foto immer über seiner Überschrift, ohne Trennstriche und mit kleinem Abstand */
 html body main .duo.rev .duo-sl:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .duo.rev .duo-pic:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________),html body main .duo.rev .duo-pics:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){order:0!important}
-html body main .duo:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){gap:6px!important;margin-bottom:14px!important}
+html body main .duo:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){gap:6px!important;margin-top:10px!important;margin-bottom:6px!important}
 html body main .duo-text .g-grp details.m-fold:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-bottom:0!important}
 html body main .duo-text details.m-fold > summary:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){min-height:44px!important}
 html body main .duo-text .g-grp:not(:has(details)):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-top:6px}
+html body main .duo-text .g-grp:not(:has(details)):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-bottom:0!important}
+html body main .duo-text .g-grp:has(details):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-bottom:0!important}
+html body main div:has(> .duo:first-child):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){margin-top:0!important;margin-bottom:8px!important}
 }
 @media(max-width:600px){
 /* Letzte Tabellenzeile ohne Strich, damit vor Aufklapp-Listen kein doppelter Strich steht */
 html body main .ort-table tr:last-child:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-bottom:0!important}
+html body main .ort-table td:empty:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:none!important}
+}
+@media(max-width:760px){
+/* Bildnachweise ans Ende des Fazits, nicht mitten hinein */
+html body main .g-dark > .container:has(> .fazit-lead):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:flex!important;flex-direction:column!important}
+html body main .g-dark > .container > .fazit-lead:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:contents!important}
+html body main .g-dark > .container > .fazit-lead > p:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){order:98!important}
+html body main .g-dark details.g-credit:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){order:99!important}
 }
