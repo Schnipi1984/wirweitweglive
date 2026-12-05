@@ -64,3 +64,10 @@ html body main .g-dark > .container > .fazit-lead:not(#_):not(#__):not(#___):not
 html body main .g-dark > .container > .fazit-lead > p:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){order:98!important}
 html body main .g-dark details.g-credit:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){order:99!important}
 }
+@media(max-width:600px){
+/* Labels, die sich von selbst verstehen, mobil weglassen */
+html body main .ort-table td[data-label="Wofür er gut ist"]:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::before{content:none!important;display:none!important}
+html body main .ort-table td[data-label="Wofür sie gut ist"]:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::before{content:none!important;display:none!important}
+html body main .ort-table td[data-label="Was es ist"]:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::before{content:none!important;display:none!important}
+html body main .ort-table td[data-label="Wie er ist"]:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::before{content:none!important;display:none!important}
+}
