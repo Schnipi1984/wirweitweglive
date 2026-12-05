@@ -71,3 +71,12 @@ html body main .ort-table td[data-label="Wofür sie gut ist"]:not(#_):not(#__):n
 html body main .ort-table td[data-label="Was es ist"]:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::before{content:none!important;display:none!important}
 html body main .ort-table td[data-label="Wie er ist"]:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________)::before{content:none!important;display:none!important}
 }
+@media(max-width:760px){
+/* Bali: Kurzlisten und Routen einklappbar */
+html body main .short > details.m-fold > summary:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:flex!important;align-items:center!important;gap:12px!important}
+html body main .short > details.m-fold > summary > img.short-th:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){flex:0 0 auto!important;width:56px!important;height:56px!important;grid-row:auto!important}
+html body main .short > details.m-fold > summary > h4:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:flex!important;align-items:center!important;gap:10px!important;flex:1 1 auto!important;min-width:0!important;margin:0!important}
+html body main .short > details.m-fold > summary > h4 .mk:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){flex:0 0 auto!important;margin:0!important}
+html body main .short:has(> details.m-fold):not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){display:block!important;border-bottom:1px solid #e4dccf!important;padding:6px 0!important}
+html body main #route .bb-text details.m-fold:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________){border-bottom:1px solid #e4dccf!important}
+}

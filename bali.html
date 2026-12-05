@@ -85,7 +85,7 @@ html body main .hero img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#
 <script src="/search.js?v=20261204c" defer></script>
 <script src="/mobile-pro.js?v=1" defer></script>
 <link rel="stylesheet" href="/extras.css?v=20261204">
-<link rel="stylesheet" href="/mobile-pro.css?v=11">
+<link rel="stylesheet" href="/mobile-pro.css?v=12">
 </head>
 <body>
 <a class="skip" href="#main">Zum Inhalt springen</a>
@@ -170,6 +170,22 @@ html body main .hero img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#
     det.className='m-fold';body.className='m-fold-body';sum.appendChild(h);
     while(card.firstChild)body.appendChild(card.firstChild);
     det.append(sum,body);card.appendChild(det);
+    sum.addEventListener('click',e=>{if(!mq.matches)e.preventDefault()});
+  });
+  document.querySelectorAll('#route .bb-text').forEach(bt=>{
+    const h=bt.querySelector('h3'),tb=bt.nextElementSibling; if(!h||!tb||!tb.classList.contains('table-wrap')||bt.querySelector('details.m-fold'))return;
+    const det=document.createElement('details'),sum=document.createElement('summary'),body=document.createElement('div');
+    det.className='m-fold';body.className='m-fold-body';sum.appendChild(h);
+    while(bt.firstChild)body.appendChild(bt.firstChild);
+    body.appendChild(tb);det.append(sum,body);bt.appendChild(det);
+    sum.addEventListener('click',e=>{if(!mq.matches)e.preventDefault()});
+  });
+  if(mq.matches)document.querySelectorAll('.short').forEach(sh=>{
+    const h=sh.querySelector('h4'),im=sh.querySelector('img.short-th'); if(!h||sh.querySelector('details.m-fold'))return;
+    const det=document.createElement('details'),sum=document.createElement('summary'),body=document.createElement('div');
+    det.className='m-fold';body.className='m-fold-body';if(im)sum.appendChild(im);sum.appendChild(h);
+    while(sh.firstChild)body.appendChild(sh.firstChild);
+    det.append(sum,body);sh.appendChild(det);
     sum.addEventListener('click',e=>{if(!mq.matches)e.preventDefault()});
   });
   const folds=()=>document.querySelectorAll('details.m-fold');
