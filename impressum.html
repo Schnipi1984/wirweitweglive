@@ -1455,7 +1455,7 @@ html body main .band-s:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#__
   const nav=document.getElementById('nav');
   menuToggle.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'Schliessen':'Menü'});
   const mobileNav=()=>getComputedStyle(menuToggle).display!=='none'||matchMedia('(hover:none)').matches;
-  nav.querySelectorAll('[data-parent]').forEach(a=>a.addEventListener('click',e=>{if(!mobileNav())return;const host=a.parentElement;e.preventDefault();e.stopPropagation();if(host.classList.contains('open')){host.classList.remove('open');return}host.parentElement.querySelectorAll(':scope>.open').forEach(x=>x.classList.remove('open'));host.classList.add('open')}));
+  nav.querySelectorAll('[data-parent]').forEach(a=>a.addEventListener('click',e=>{if(!mobileNav())return;const host=a.parentElement;e.preventDefault();e.stopPropagation();const dr=host.querySelector(':scope>.nav-drop,:scope>.nav-sub-drop');if(dr&&!dr.querySelector(':scope>.nav-ueber')){const u=document.createElement('a');u.className='nav-ueber';u.href=a.getAttribute('href');u.textContent='Übersicht';dr.insertBefore(u,dr.firstChild)}if(host.classList.contains('open')){host.classList.remove('open');return}host.parentElement.querySelectorAll(':scope>.open').forEach(x=>x.classList.remove('open'));host.classList.add('open')}));
   nav.querySelectorAll('a:not([data-parent])').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='Menü'}));
   const dialog=document.getElementById('table-dialog');
   let dialogTrigger=null;
