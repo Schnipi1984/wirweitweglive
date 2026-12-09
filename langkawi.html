@@ -1520,7 +1520,7 @@ html body main .hero img:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#
   const nav=document.getElementById('nav');
   menuToggle.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'Schliessen':'Menü'});
   const mobileNav=()=>getComputedStyle(menuToggle).display!=='none'||matchMedia('(hover:none)').matches;
-  nav.querySelectorAll('[data-parent]').forEach(a=>a.addEventListener('click',e=>{if(!mobileNav())return;const host=a.parentElement;if(!host.classList.contains('open')){e.preventDefault();e.stopPropagation();host.parentElement.querySelectorAll(':scope>.open').forEach(x=>x.classList.remove('open'));host.classList.add('open')}}));
+  nav.querySelectorAll('[data-parent]').forEach(a=>a.addEventListener('click',e=>{if(!mobileNav())return;const host=a.parentElement;e.preventDefault();e.stopPropagation();if(host.classList.contains('open')){host.classList.remove('open');return}host.parentElement.querySelectorAll(':scope>.open').forEach(x=>x.classList.remove('open'));host.classList.add('open')}));
   nav.querySelectorAll('a:not([data-parent])').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('is-open');menuToggle.setAttribute('aria-expanded','false');menuToggle.textContent='Menü'}));
   const dialog=document.getElementById('table-dialog');
   let dialogTrigger=null;
